@@ -1,5 +1,15 @@
 [
   {
+    "name": "hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "language": null,
+    "stargazers_count": 0,
+    "html_url": "https://github.com/ronihs/hyperframes",
+    "pushed_at": "2026-12-02T06:13:26Z",
+    "fork": true,
+    "topics": []
+  },
+  {
     "name": "gods-eye-view",
     "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
     "language": null,
@@ -15,7 +25,7 @@
     "language": "HTML",
     "stargazers_count": 1,
     "html_url": "https://github.com/ronihs/ronihs.github.io",
-    "pushed_at": "2026-12-01T01:55:55Z",
+    "pushed_at": "2026-12-02T02:16:27Z",
     "fork": false,
     "topics": []
   },
