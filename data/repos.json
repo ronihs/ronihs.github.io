@@ -1,5 +1,25 @@
 [
   {
+    "name": "lemo-opuscar",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "language": null,
+    "stargazers_count": 0,
+    "html_url": "https://github.com/ronihs/lemo-opuscar",
+    "pushed_at": "2026-11-26T09:48:06Z",
+    "fork": true,
+    "topics": []
+  },
+  {
+    "name": "VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "language": null,
+    "stargazers_count": 0,
+    "html_url": "https://github.com/ronihs/VoiceStudio",
+    "pushed_at": "2026-12-03T15:10:41Z",
+    "fork": true,
+    "topics": []
+  },
+  {
     "name": "hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "language": null,
@@ -25,7 +45,7 @@
     "language": "HTML",
     "stargazers_count": 1,
     "html_url": "https://github.com/ronihs/ronihs.github.io",
-    "pushed_at": "2026-12-02T02:16:27Z",
+    "pushed_at": "2026-12-03T07:09:16Z",
     "fork": false,
     "topics": []
   },
